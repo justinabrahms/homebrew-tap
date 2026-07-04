@@ -5,23 +5,23 @@
 class Ncr < Formula
   desc "Read a pull request outside-in, following call paths — not alphabetical."
   homepage "https://github.com/justinabrahms/ncr"
-  version "0.1.1"
+  version "0.2.0"
   license "MIT"
 
   depends_on "gh"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/justinabrahms/ncr/releases/download/v0.1.1/ncr_0.1.1_darwin_amd64.tar.gz"
-      sha256 "b5d85f0e0ee9b0821d763a761fd3b169b2eb4f4cbe6f49c3bb4e987ba12565e3"
+      url "https://github.com/justinabrahms/ncr/releases/download/v0.2.0/ncr_0.2.0_darwin_amd64.tar.gz"
+      sha256 "d376cdce16e197c8eb69860ffb6ae52c72c20b05d37f70a7804664d90d25bf8f"
 
       define_method(:install) do
         bin.install "ncr"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/justinabrahms/ncr/releases/download/v0.1.1/ncr_0.1.1_darwin_arm64.tar.gz"
-      sha256 "1c76024ef25b9f45cc842b09e5d85a1f7ed5b1477d591586de214a1ff22951c8"
+      url "https://github.com/justinabrahms/ncr/releases/download/v0.2.0/ncr_0.2.0_darwin_arm64.tar.gz"
+      sha256 "abd6162b8958935b4aae4c3d1a023858f88d3b44710ce6055e33849a6cb221d6"
 
       define_method(:install) do
         bin.install "ncr"
@@ -31,15 +31,15 @@ class Ncr < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/justinabrahms/ncr/releases/download/v0.1.1/ncr_0.1.1_linux_amd64.tar.gz"
-      sha256 "151245fd753adf38d95a2e97fa293151504beae96b62620f77bde48a37385e94"
+      url "https://github.com/justinabrahms/ncr/releases/download/v0.2.0/ncr_0.2.0_linux_amd64.tar.gz"
+      sha256 "b37995ba11e087ff3578f813baa9b71c59cc33299717ee4ee1759abb267dc56f"
       define_method(:install) do
         bin.install "ncr"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/justinabrahms/ncr/releases/download/v0.1.1/ncr_0.1.1_linux_arm64.tar.gz"
-      sha256 "3c4b40b8551cdba1d28df0bfab43259075254e3502aaed69d651268b215f4a91"
+      url "https://github.com/justinabrahms/ncr/releases/download/v0.2.0/ncr_0.2.0_linux_arm64.tar.gz"
+      sha256 "80cc8712507d3748fa90a6c71896eb53d0979f95b544928ff4905ed07896e7af"
       define_method(:install) do
         bin.install "ncr"
       end
