@@ -2,25 +2,25 @@ class Secretcode < Formula
   desc "Animated Vigenere cipher machine for kids"
   homepage "https://github.com/justinabrahms/kid-secret-codes"
   license "MIT"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/justinabrahms/kid-secret-codes/releases/download/v0.3.0/secretcode_0.3.0_darwin_arm64.tar.gz"
-      sha256 "4f18b12e1fc2c4f38a56fa8fb066e6b2bc11ac36fdee5e76f98e180643da213c"
+      url "https://github.com/justinabrahms/kid-secret-codes/releases/download/v0.4.0/secretcode_0.4.0_darwin_arm64.tar.gz"
+      sha256 "e5e5799bc334c67c8318f0ae4546c5ddf1ec43723a8aea9220a6827fdef153dd"
     else
-      url "https://github.com/justinabrahms/kid-secret-codes/releases/download/v0.3.0/secretcode_0.3.0_darwin_amd64.tar.gz"
-      sha256 "73fd3e667dd632946211f36af6f4876f395117ab9aab96caa90674a07543f070"
+      url "https://github.com/justinabrahms/kid-secret-codes/releases/download/v0.4.0/secretcode_0.4.0_darwin_amd64.tar.gz"
+      sha256 "43e256cbccfe6278ce7ade7b91d752a314685eaf561d76ced9c807154d0e4df9"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/justinabrahms/kid-secret-codes/releases/download/v0.3.0/secretcode_0.3.0_linux_arm64.tar.gz"
-      sha256 "51f2591c61fbc84a9e99f69d6db62c001cb5cb6900e760ee617fe0c6ad044f5a"
+      url "https://github.com/justinabrahms/kid-secret-codes/releases/download/v0.4.0/secretcode_0.4.0_linux_arm64.tar.gz"
+      sha256 "0767907e5b0a20f5ff247d9a93a910c4a057f82c87fc0edeca4646fd8dae1a2f"
     else
-      url "https://github.com/justinabrahms/kid-secret-codes/releases/download/v0.3.0/secretcode_0.3.0_linux_amd64.tar.gz"
-      sha256 "b49c3658d160faf3a7625f7c0af5df11f3f84ba546614d1955bee5b1ef1388ae"
+      url "https://github.com/justinabrahms/kid-secret-codes/releases/download/v0.4.0/secretcode_0.4.0_linux_amd64.tar.gz"
+      sha256 "97867ba240d1098ddf688c0c65a844bbb10d50391e680845b1c30ca95b15a884"
     end
   end
 
@@ -29,7 +29,7 @@ class Secretcode < Formula
   end
 
   test do
-    assert_equal "v0.3.0", shell_output("#{bin}/secretcode --version").split.last
+    assert_equal "v0.4.0", shell_output("#{bin}/secretcode --version").split.last
     assert_equal "TEWOC", shell_output("#{bin}/secretcode --parent --key MALDON HELLO").strip
   end
 end
